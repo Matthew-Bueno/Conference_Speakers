@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+        
+body {
+    font-family: Arial, sans-serif;
+    background: #F5F5F5;
+    color: #333;
+}
+
+.top {
+    background: #3296D7;
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+}
+        
+.top h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.top p {
+    color: #4276A1;
+}
+
+
+.speakers-grid {
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+        
+.speaker-card {
+    height: 525px;
+    font-size: 15px;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+        
+.speaker-picture {
+    font-size: 60px;
+    text-align: center;
+    padding: 30px 0;
+    margin-bottom: 15px;
+}
+.speaker-name {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.speaker-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.speaker-biography {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.speaker-topic {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.speaker-expertise {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+.speaker-website {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.speaker-twitter {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.speaker-linkedIn {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
